@@ -1,0 +1,137 @@
+.login-page {
+  display: flex;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.login-image-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8f9fa;
+  padding: 40px;
+}
+
+.login-website-image {
+  width: 100%;
+  max-width: 500px;
+  object-fit: contain;
+}
+
+.login-form-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.login-form-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 48px 40px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+}
+
+.login-logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.login-logo-image {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 12px;
+}
+
+.login-logo-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0;
+}
+
+.login-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #4a5568;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.login-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #1a202c;
+  background: #f7fafc;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.login-input:focus {
+  border-color: #4299e1;
+  background: #fff;
+}
+
+.login-input-group {
+  margin-bottom: 20px;
+}
+
+.login-error-msg {
+  color: #e53e3e;
+  font-size: 13px;
+  margin-top: 4px;
+  margin-bottom: 12px;
+}
+
+.login-button {
+  width: 100%;
+  padding: 13px;
+  background: #4299e1;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 4px;
+}
+
+.login-button:hover {
+  background: #3182ce;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .login-page {
+    flex-direction: column;
+  }
+
+  .login-image-section {
+    display: none;
+  }
+
+  .login-form-section {
+    flex: 1;
+    padding: 24px 16px;
+  }
+
+  .login-form-card {
+    padding: 32px 20px;
+    box-shadow: none;
+    border: none;
+  }
+}

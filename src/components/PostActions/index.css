@@ -1,0 +1,30 @@
+.post-actions-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 0 6px;
+}
+
+.post-action-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  color: #4a5568;
+  padding: 0;
+  transition: transform 0.15s;
+}
+
+.post-action-btn:hover {
+  transform: scale(1.1);
+}
+
+.post-like-btn {
+  color: #e53e3e;
+}
+
+.post-unlike-btn {
+  color: #718096;
+}

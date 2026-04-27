@@ -1,0 +1,880 @@
+{
+  "test_case_results": [
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_1",
+      "evaluation_result": "CORRECT",
+      "title": "When \"/login\" is provided as the URL by an unauthenticated user, then the page should be navigated to Login Route and consists of an HTML image element with alt attribute value as \"website login\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_2",
+      "evaluation_result": "CORRECT",
+      "title": "When \"/login\" is provided as the URL by an authenticated user, then the page should be navigated to Home Route and responses received from userStories, posts should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_3",
+      "evaluation_result": "CORRECT",
+      "title": "Login Route should consist of an HTML form element",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_4",
+      "evaluation_result": "CORRECT",
+      "title": "Login Route should consist of an HTML image element with alt attribute value as \"website login\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_5",
+      "evaluation_result": "CORRECT",
+      "title": "Login Route should consist of an HTML image element with alt attribute value as \"website logo\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_6",
+      "evaluation_result": "CORRECT",
+      "title": "Login Route should consist of an HTML main heading element with text content as \"Insta Share\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_7",
+      "evaluation_result": "CORRECT",
+      "title": "Login Route should consist of the HTML input element with label text as \"USERNAME\" and type attribute value as \"text\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_8",
+      "evaluation_result": "CORRECT",
+      "title": "Login Route should consist of the HTML input element with label text as \"PASSWORD\" and type attribute value as \"password\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_9",
+      "evaluation_result": "CORRECT",
+      "title": "Login Route should consist of an HTML button element with text content as \"Login\" and type attribute value as \"submit\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_10",
+      "evaluation_result": "CORRECT",
+      "title": "When a non-empty value is provided in the HTML input element with the label text as \"USERNAME\", then the value provided should be displayed in the HTML input element",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_11",
+      "evaluation_result": "CORRECT",
+      "title": "When a non-empty value is provided in the HTML input element with the label text as \"PASSWORD\", then the value provided should be displayed in the HTML input element",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_12",
+      "evaluation_result": "CORRECT",
+      "title": "When non-empty values are provided for username and password and the Login button is clicked, an HTTP POST request should be made to the given Login API URL",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_13",
+      "evaluation_result": "CORRECT",
+      "title": "When an invalid username and valid password are provided and the Login button is clicked then the respective error message should be displayed and the page should not be navigated",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_14",
+      "evaluation_result": "CORRECT",
+      "title": "When the valid username and password are provided and the Login button is clicked, then the Cookies.set() method should be called with three arguments - \"jwt_token\" string as the first argument, JWT token value as the second argument, and expiry days as the third argument",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_15",
+      "evaluation_result": "CORRECT",
+      "title": "When a valid username and valid password are provided and the Login button is clicked then the page should be navigated to Home Route",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_16",
+      "evaluation_result": "CORRECT",
+      "title": "Home Route should consist of an HTML image element with alt attribute value as \"website logo\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_17",
+      "evaluation_result": "CORRECT",
+      "title": "Home Route should consist of an HTML image element with alt attribute value as \"website logo\" and it should be wrapped with the Link from \"react-router-dom\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_18",
+      "evaluation_result": "CORRECT",
+      "title": "Home Route should consist of an HTML main heading element with text content as \"Insta Share\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_19",
+      "evaluation_result": "CORRECT",
+      "title": "Home Route should consist of an HTML input element with the placeholder text content as \"Search Caption\" and type as \"search\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_20",
+      "evaluation_result": "CORRECT",
+      "title": "Home Route should consist of the HTML button element with \"FaSearch\" icon imported from the \"react-icons/fa\" and should consist of testid attribute value as \"searchIcon\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_21",
+      "evaluation_result": "CORRECT",
+      "title": "Home Route should consist of an HTML element with text content as \"Home\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_22",
+      "evaluation_result": "CORRECT",
+      "title": "Home Route should consist of a Link from react-router-dom with text content as \"Home\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_23",
+      "evaluation_result": "CORRECT",
+      "title": "Home Route should consist of an HTML element with text content as \"Profile\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_24",
+      "evaluation_result": "CORRECT",
+      "title": "Home Route should consist of a Link from react-router-dom with text content as \"Profile\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_25",
+      "evaluation_result": "CORRECT",
+      "title": "Home Route should consist of an HTML button element with text content as \"Logout\" in the Header",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_26",
+      "evaluation_result": "CORRECT",
+      "title": "When a non-empty value is provided in the HTML input element with the placeholder text content as \"Search Caption\" and type as \"search\", then the value provided should be displayed in the HTML input element",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_27",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is in progress, then the page should consist of HTML container element with testid attribute value as \"loader\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_28",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful, then the page should consist of an HTML main heading element with the text content as \"Search Results\" and response received from Search Posts API URL should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_29",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful, then each Post should consist of an HTML image element with alt attribute value as \"post author profile\" and src as the value of key \"profile_pic\" from the posts received from Search Posts API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_30",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful, then each Post should consist of an HTML element with text content as the value of the key \"user_name\" from the posts received from Search Posts API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_31",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful, then each Post should consist of an HTML image element with alt attribute value as \"post\" and src as the value of key \"image_url\" from the post_details received from Search Posts API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_32",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful, then each Post should consist of an HTML button element with the \"BsHeart\" icon imported from the \"react-icons/bs\" and testid attribute value as \"likeIcon\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_33",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful, then each Post should consist of an HTML paragraph element with text content as the value of the key \"caption\" from the post_details received from Search Posts API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_34",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful, then each Post should consist of an HTML paragraph element with text content as the value of the key \"likes_count\" from the post_details received from Search Posts API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_35",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful, then each Post should consist of HTML span elements with text content as the value of the key \"user_name\" from the comments received from Search Posts API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_36",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful, then each Post should consist of an HTML paragraph elements with text content as the value of the key \"comment\" from the comments received from Search Posts API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_37",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful, then each Post should consist of an HTML paragraph element with text content as the value of the key \"created_at\" from the posts received from Search Posts API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_38",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful and username in the specific post is clicked, then the page should be navigated to User Profile route and response received from the User Profile API should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_39",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful and the like icon of a specific post is clicked, then an HTTP POST request should be made to Post Like API URL with like status as true",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_40",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful and the like icon of a specific post is clicked, then the like icon should be changed to unlike icon and should contain the testid attribute value as \"unLikeIcon\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_41",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful and the like icon of a specific post is clicked, then the likes count of that post item should be incremented by one",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_42",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful and the unlike icon of a specific post is clicked, then an HTTP POST request should be made to Post Like API URL with like status false",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_43",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful and the unlike icon of a specific post is clicked, then the icon should be changed to like icon and should contain the testid attribute value as \"likeIcon\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_44",
+      "evaluation_result": "CORRECT",
+      "title": "When the search results API in the Home Route is successful and the unlike icon of a specific post is clicked, then the likes count of that post item should be decrement by one",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_45",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to Search Posts API URL in the Home Route returns the search posts as empty, then the page should consist of the HTML image element with alt attribute value as \"search not found\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_46",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to Search Posts API URL in the Home Route returns the search posts as empty, then the page should consist of the HTML main heading element with text content as \"Search Not Found\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_47",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to Search Posts API URL in the Home Route returns the search posts as empty, then the page should consist of the HTML paragraph element with text content as \"Try different keyword or search again\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_48",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to Search Posts API URL in the Home Route is unsuccessful, then the page should consist of the HTML image element with alt attribute value as \"failure view\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_49",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to Search Posts API URL in the Home Route is unsuccessful, then the page should consist of the HTML paragraph element with text content as \"Something went wrong. Please try again\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_50",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to Search Posts API URL in the Home Route is unsuccessful, the page should consist of the HTML button element with text content as \"Try again\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_51",
+      "evaluation_result": "CORRECT",
+      "title": "When the Search Results HTTP GET request made in Home Route is unsuccessful and the \"Try again\" button is clicked, then an HTTP GET request should be made to Search Posts API URL",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_52",
+      "evaluation_result": "CORRECT",
+      "title": "When the \"Profile\" link in the Header of the Home Route is clicked, then the page should be navigated to My profile Route and response received from My Profile API should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_53",
+      "evaluation_result": "CORRECT",
+      "title": "My Profile Route should consist of an HTML image element with alt attribute value as \"website logo\" and it should be wrapped with the Link from \"react-router-dom\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_54",
+      "evaluation_result": "CORRECT",
+      "title": "When the \"Home\" link in the Header of the My Profile Route is clicked, then the page should be navigated to Home Route and response received from User Stories API and Posts API should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_55",
+      "evaluation_result": "CORRECT",
+      "title": "User Profile Route should consist of a Link from react-router-dom with text content as \"Profile\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_56",
+      "evaluation_result": "CORRECT",
+      "title": "When the \"Profile\" link in the Header of the User Profile Route is clicked, then the page should be navigated to Profile Route and response received from My Profile API should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_57",
+      "evaluation_result": "CORRECT",
+      "title": "When the \"Logout\" button in the Header of the Home Route is clicked, then the Cookies.remove() method should be called with the argument as \"jwt_token\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_58",
+      "evaluation_result": "CORRECT",
+      "title": "When the \"Logout\" button in the Header of the Home Route is clicked, then the page should be navigated to Login Route and should consist of an HTML button element with text content as \"Login\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_59",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful, then the page should consist of at least four HTML list items, User Stories List and User Posts List should be rendered using a unique key as a prop to display each Story and Post respectively",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_60",
+      "evaluation_result": "CORRECT",
+      "title": "When the Home Route is opened, an HTTP GET request should be made to User Stories API URL and responses received from the User Stories API and Posts API should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_61",
+      "evaluation_result": "CORRECT",
+      "title": "When the Home Route is opened, an HTTP GET request should be made to Posts API URL and responses received from the User Stories API and Posts API should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_62",
+      "evaluation_result": "CORRECT",
+      "title": "When \"/\" is provided in the URL by an unauthenticated user, then the page should be navigated to Login Route and consists of an HTML image element with alt attribute value as \"website login\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_63",
+      "evaluation_result": "CORRECT",
+      "title": "When \"/\" is provided in the URL by an authenticated user, then the page should be navigated to Home Route and responses received from the User Stories API and Posts API should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_64",
+      "evaluation_result": "CORRECT",
+      "title": "When the Home Route is opened, it should initially consist of two HTML container elements with testid attribute value as \"loader\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_65",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful, then the page should consist of at least three HTML unordered list elements to display nav items list, User Stories list and Posts list received from response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_66",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful, then the page should consist of at least six HTML list items",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_67",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful, then each Post should consist of an HTML image element with alt attribute value as \"post author profile\" and src as the value of key \"profile_pic\" from posts received from Posts API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_68",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful, then each Post should consist of an HTML element with text content as the value of the key \"user_name\" from posts received from Posts API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_69",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful, then each Post should consist of an HTML image element with alt attribute value as \"post\" and src as the value of key \"image_url\" in post_details received from Posts API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_70",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful, then each Post should consist of an HTML button element with the \"BsHeart\" icon from the \"react-icons\" with testid attribute value as \"likeIcon\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_71",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful, then each Post should consist of an HTML paragraph element with text content as the value of the key \"caption\" from post_details received from Posts API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_72",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful, then each Post should consist of an HTML paragraph element with text content as the value of the key \"likes_count\" from post_details received from Posts API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_73",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful, then each Post should consist of an HTML element with text content as the value of the key \"user_name\" from comments received from Posts API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_74",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful, then each Post should consist of an HTML paragraph element with text content as the value of the key \"comment\" from comments received from Posts API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_75",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful, then each Post should consist of an HTML paragraph element with text content as the value of the key \"created_at\" from posts received from Posts API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_76",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful and username in the specific post is clicked then the page should be navigated to User Profile route and response received from the User Profile API should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_77",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful and the like icon of a specific post is clicked then an HTTP POST request should be made to Post Like API URL with like status as true",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_78",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful and the like icon of a specific post is clicked then the like icon should be changed to unlike icon and should contain the testid attribute value as \"unLikeIcon\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_79",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful and the like icon of a specific post is clicked then the likes count of that post item should be incremented by one",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_80",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful and the unlike icon of a specific post is clicked then an HTTP POST request should be made to Post Like API URL with like status as false",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_81",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful and the unlike icon of a specific post is clicked then the unlike icon should be changed to that post item and should contain the testid attribute value as \"likeIcon\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_82",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests in the Home Route are successful and the unlike icon of a specific post is clicked then the likes count of that post item should be decremented by one",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_83",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to User Stories API URL in the Home Route is unsuccessful, then the page should consist of the HTML image element with alt attribute value as \"failure view\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_84",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to User Stories API URL in the Home Route is unsuccessful, then the page should consist of the HTML paragraph element with text content as \"Something went wrong. Please try again\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_85",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to User Stories API URL in the Home Route is unsuccessful, then the page should consist of the HTML button element with text content as \"Try again\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_86",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to User Stories API URL in the Home Route is unsuccessful and the \"Try again\" button is clicked, then an HTTP GET request should be made to User Stories API URL",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_87",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to Posts API URL in the Home Route is unsuccessful, then the page should consist of the HTML image element with alt attribute value as \"failure view\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_88",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to Posts API URL in the Home Route is unsuccessful, then the page should consist of the HTML paragraph element with text content as \"Something went wrong. Please try again\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_89",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to Posts API URL in the Home Route is unsuccessful, then the page should consist of the HTML button element with text content as \"Try again\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_90",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to Posts API URL in the Home Route is unsuccessful and the \"Try again\" button is clicked, then an HTTP GET request should be made to Posts API URL",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_91",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the My Profile Route is successful, then the page should consist of at least four HTML list items, then the page should consist of at least four HTML list items, My Stories List and My Posts List should be rendered using a unique key as a prop to display each Story and Post respectively",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_92",
+      "evaluation_result": "CORRECT",
+      "title": "When the My Profile Route is opened, an HTTP GET request should be made to My Profile API URL",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_93",
+      "evaluation_result": "CORRECT",
+      "title": "When \"/my-profile\" is provided in the URL by an unauthenticated user, then the page should be navigated to Login Route and consists of an HTML image element with alt attribute value as \"website login\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_94",
+      "evaluation_result": "CORRECT",
+      "title": "When the \"/my-profile\" is provided in the URL by an authenticated user, then the page should be navigated to My Profile Route and consists of an HTML main heading element with text content as the value of the key \"user_name\" from the profile received from the My Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_95",
+      "evaluation_result": "CORRECT",
+      "title": "When the My Profile Route is opened, it should initially consist of an HTML container element with testid attribute value as \"loader\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_96",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the My Profile Route is successful, then the page should consist of at least two HTML unordered list elements to display Posts and Stories list received from response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_97",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the My Profile Route is successful, then the page should consist of at least four HTML list items to display My Stories and My Posts list items received from the response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_98",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the My Profile Route is successful, then the page should consist of the HTML image element with alt attribute value as \"my profile\" and src as the value of key \"profile_pic\" from the profile received from the My Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_99",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the My Profile Route is successful, then the page should consist of the HTML main heading element with text content as the value of the key \"user_name\" from the profile received from the My Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_100",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the My Profile Route is successful, then the page should consist of the HTML element with text content as the value of the key \"posts_count\" from the profile received from the My Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_101",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the My Profile Route is successful, then the page should consist of the HTML element with text content as the value of the key \"followers_count\" from the profile received from the My Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_102",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the My Profile Route is successful, then the page should consist of the HTML element with text content as the value of the key \"following_count\" from the profile received from the My Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_103",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the My Profile Route is successful, then the page should consist of the HTML paragraph element with text content as the value of the key \"user_id\" from the profile received from the My Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_104",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the My Profile Route is successful, then the page should consist of the HTML paragraph element with text content as the value of the key \"user_bio\" from the profile received from the My Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_105",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the My Profile Route is successful, then the page should consist of the HTML image element with alt attribute value as \"my story\" and src as the value of key \"image\" from each object in stories received from the My Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_106",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the My Profile Route is successful, then the page should consist of the \"BsGrid3X3\" icon from \"react-icons\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_107",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the My Profile Route is successful, then the page should consist of the HTML main heading element with text content as \"Posts\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_108",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the My Profile Route is successful, then the page should consist of the HTML image element with alt attribute value as \"my post\" and src as the value of key \"image\" from each object in posts received from the My Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_109",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the My Profile Route is successful, then the page should consist of the \"BiCamera\" icon from \"react-icons\" when there are no posts",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_110",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to My Profile API URL in the My Profile Route returns my posts as empty, then the page should consist of the HTML main heading element with text content as \"No Posts\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_111",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to My Profile API URL in the My Profile Route is unsuccessful, then the page should consist of the HTML image element with alt attribute value as \"failure view\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_112",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to My Profile API URL in the My Profile Route is unsuccessful, then the page should consist of the HTML paragraph element with text content as \"Something went wrong. Please try again\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_113",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to My Profile API URL in the My Profile Route is unsuccessful, then the page should consist of the HTML button element with text content as \"Try again\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_114",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to My Profile API URL in the My Profile Route is unsuccessful and the HTML button element with text content as \"Try again\" is clicked, then an HTTP GET request should be made to My Profile API URL",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_115",
+      "evaluation_result": "CORRECT",
+      "title": "When the \"/bad-path\" is provided as the URL in the browser tab, then the page should be navigated to NotFound Route and consist of an HTML image element with alt attribute value as \"page not found\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_116",
+      "evaluation_result": "CORRECT",
+      "title": "When the \"/bad-path\" is provided as the URL in the browser tab, then the page should be navigated to NotFound Route and consist of the HTML main heading element with text content as \"PAGE NOT FOUND\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_117",
+      "evaluation_result": "CORRECT",
+      "title": "When the \"/bad-path\" is provided as the URL in the browser tab, then the page should be navigated to NotFound Route and consist of the HTML paragraph element with text content as \"we are sorry, the page you requested could not be found\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_118",
+      "evaluation_result": "CORRECT",
+      "title": "When the \"/bad-path\" is provided as the URL in the browser tab, then the page should be navigated to NotFound Route and consist of an HTML button element with text content as \"Home Page\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_119",
+      "evaluation_result": "CORRECT",
+      "title": "In the NotFound Route, if the user clicks on the HTML button element with text content as \"Home Page\" then it should navigate to Home Page and responses received from the User Stories API, Posts API should be displayed",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_120",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests of Home Route are successful, then the page should consist of a \"react-slick\" third party library to display stories list",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_121",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests of Home Route are successful, then the page should consist of a \"react-slick\" third party library with all the user story images with src value as the key \"story_url\" received from userStoriesResponse",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_122",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET requests of Home Route are successful, then the page should consist of a \"react-slick\" third party library with all the user names received from the key \"user_name\" from userStoriesResponse",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_123",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the User Profile Route is successful, then the page should consist of at least four HTML list items, User Stories List and User Posts List should be rendered using a unique key as a prop to display each Story and Post respectively",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_124",
+      "evaluation_result": "CORRECT",
+      "title": "When the User Profile Route is opened, an HTTP GET request should be made to the User Profile API URL with the user id as path parameter",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_125",
+      "evaluation_result": "CORRECT",
+      "title": "When \"/users/:id\" is provided in the URL by an unauthenticated user, then the page should be navigated to Login Route and consists of an HTML image element with alt attribute value as \"website login\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_126",
+      "evaluation_result": "CORRECT",
+      "title": "When \"/users/:id\" is provided in the URL by an authenticated user, then the page should be navigated to User Profile Route and consists of an HTML main heading element with text content as the value of the key \"user_name\" from the user_details received from the User Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_127",
+      "evaluation_result": "CORRECT",
+      "title": "When the User Profile Route is opened, it should initially consist of an HTML container element with testid attribute value as \"loader\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_128",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the User Profile Route is successful, then the page should consist of at least two HTML unordered list elements to display Posts and Stories list received from response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_129",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the User Profile Route is successful, then the page should consist of at least four HTML list items to display User Stories and User Posts list items received from the response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_130",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the User Profile Route is successful, then the page should consist of the HTML image element with alt attribute value as \"user profile\" and src as the value of key \"profile_pic\" from the user_details received from the User Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_131",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the User Profile Route is successful, then the page should consist of the HTML main heading element with text content as the value of the key \"user_name\" from the user_details received from the User Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_132",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the User Profile Route is successful, then the page should consist of the HTML element with text content as the value of the key \"posts_count\" from the user_details received from the User Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_133",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the User Profile Route is successful, then the page should consist of the HTML element with text content as the value of the key \"followers_count\" from the user_details received from the User Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_134",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the User Profile Route is successful, then the page should consist of the HTML element with text content as the value of the key \"following_count\" from the user_details received from the User Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_135",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the User Profile Route is successful, then the page should consist of the HTML paragraph element with text content as the value of the key \"user_id\" from the user_details received from the User Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_136",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the User Profile Route is successful, then the page should consist of the HTML paragraph element with text content as the value of the key \"user_bio\" from the user_details received from the User Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_137",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the User Profile Route is successful, then the page should consist of the HTML image element with alt attribute value as \"user story\" and src as the value of key \"image\" from each object in stories received from the User Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_138",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the User Profile Route is successful, then the page should consist of the \"BsGrid3X3\" icon from \"react-icons\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_139",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the User Profile Route is successful, then the page should consist of the HTML main heading element with text content as \"Posts\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_140",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the User Profile Route is successful, then the page should consist of the HTML image element with alt attribute value as \"user post\" and src as the value of key \"image\" from each object in posts received from the User Profile API response",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_141",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request in the User Profile Route is successful, then the page should consist of the \"BiCamera\" icon from \"react-icons\" when there are no posts",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_142",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to the User Profile API URL in the User Profile Route returns user posts as empty, then the page should consist of the HTML main heading element with text content as \"No Posts\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_143",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to the User Profile API URL in the User Profile Route is unsuccessful, then the page should consist of the HTML image element with alt attribute value as \"failure view\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_144",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to the User Profile API URL in the User Profile Route is unsuccessful, then the page should consist of the HTML paragraph element with text content as \"Something went wrong. Please try again\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_145",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to the User Profile API URL in the User Profile Route is unsuccessful, then the page should consist of the HTML button element with text content as \"Try again\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCP7NGIW_TEST_146",
+      "evaluation_result": "CORRECT",
+      "title": "When the HTTP GET request made to the User Profile API URL in the User Profile Route is unsuccessful and the HTML button element with text content as \"Try again\" is clicked, then an HTTP GET request should be made to User Profile API URL",
+      "errorMessages": []
+    }
+  ]
+}
