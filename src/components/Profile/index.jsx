@@ -49,11 +49,11 @@ const Profile = ({profileData, isMyProfile}) => {
         <ul className="profile-stories-row">
           {stories.map(story => (
             <li key={story.id}>
-            <img
-              src={story.image}
-              alt={altStoryText}
-              className="profile-story-img"
-            />
+              <img
+                src={story.image}
+                alt={altStoryText}
+                className="profile-story-img"
+              />
             </li>
           ))}
         </ul>
@@ -75,16 +75,16 @@ const Profile = ({profileData, isMyProfile}) => {
         </div>
       ) : (
         <ul className="profile-posts-grid">
-           { posts.map(post => (
-              <li key={post.id}>
+          {posts.map(post => (
+            <li key={post.id}>
               <img
                 src={post.image}
                 alt={altPostText}
                 className="profile-post-img"
               />
-              </li>
-            ))}
-            </ul>
+            </li>
+          ))}
+        </ul>
       )}
     </>
   )

@@ -52,18 +52,18 @@ const UserStories = () => {
     return <FailureView onRetry={fetchStories} />
   }
 
-  return(
+  return (
     <>
-    <ul className="user-stories-container">
-      <Slider {...reactSlickSettings}>
-        {stories.map(story => (
-          <UserStory
-            key={story.user_id}
-            story={story}
-            onClick={setActiveStory}
-          />
-        ))}
-      </Slider>
+      <ul className="user-stories-container">
+        <Slider {...reactSlickSettings}>
+          {stories.map(story => (
+            <UserStory
+              key={story.user_id}
+              story={story}
+              onClick={setActiveStory}
+            />
+          ))}
+        </Slider>
       </ul>
       <UserStoriesModal
         story={activeStory}

@@ -3,7 +3,7 @@ import './index.css'
 const FailureView = ({onRetry}) => (
   <div className="failure-view-container">
     <img
-      src="https://assets.ccbp.in/frontend/react-js/instagram-mini-project/failure/instagram-mini-project-failure-img.png"
+      src="https://res.cloudinary.com/dyuv473hl/image/upload/v1777275005/Group_7737_s36wxq.png"
       alt="failure view"
       className="failure-view-img"
     />

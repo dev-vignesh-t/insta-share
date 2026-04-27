@@ -33,7 +33,7 @@ const LoginForm = () => {
     <div className="login-page">
       <div className="login-image-section">
         <img
-          src="https://assets.ccbp.in/frontend/react-js/instagram-mini-project/login/instagram-mini-project-login-img.png"
+          src="https://res.cloudinary.com/dyuv473hl/image/upload/v1777273997/Illustration_d1kbsb.png"
           alt="website login"
           className="login-website-image"
         />
@@ -43,7 +43,7 @@ const LoginForm = () => {
         <div className="login-form-card">
           <div className="login-logo-container">
             <img
-              src="https://assets.ccbp.in/frontend/react-js/instagram-mini-project/logo/instagram-mini-project-logo.png"
+              src="https://res.cloudinary.com/dyuv473hl/image/upload/v1777273996/Standard_Collection_8_b0of65.png"
               alt="website logo"
               className="login-logo-image"
             />

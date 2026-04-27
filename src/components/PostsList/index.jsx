@@ -62,7 +62,7 @@ const PostsList = ({searchQuery}) => {
     return (
       <div className="search-not-found-container">
         <img
-          src="https://assets.ccbp.in/frontend/react-js/instagram-mini-project/no-post-img.png"
+          src="https://res.cloudinary.com/dyuv473hl/image/upload/v1777273997/Group_skuvxc.png"
           alt="search not found"
           className="search-not-found-img"
         />
@@ -80,10 +80,10 @@ const PostsList = ({searchQuery}) => {
         <h1 className="search-results-heading">Search Results</h1>
       )}
       <ul className="posts-list-container">
-      {posts.map(post => (
-        <Post key={post.post_id} post={post} />
-      ))}
-    </ul>
+        {posts.map(post => (
+          <Post key={post.post_id} post={post} />
+        ))}
+      </ul>
     </>
   )
 }

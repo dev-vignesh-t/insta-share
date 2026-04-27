@@ -7,7 +7,7 @@ const NotFound = () => {
   return (
     <div className="not-found-container">
       <img
-        src="https://assets.ccbp.in/frontend/react-js/instagram-mini-project/not-found/instagram-mini-project-not-found-img.png"
+        src="https://res.cloudinary.com/dyuv473hl/image/upload/v1777273997/erroring_2_g0r8sf.png"
         alt="page not found"
         className="not-found-img"
       />
